@@ -10,6 +10,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/divyanshchhabria/"><img src="https://img.shields.io/badge/LinkedIn-Divyansh_Chhabria-D9822B?style=for-the-badge&logo=linkedin&logoColor=FFE9B8&labelColor=0C1712" alt="LinkedIn" /></a>
   <a href="https://github.com/divc13"><img src="https://img.shields.io/badge/GitHub-divc13-D9822B?style=for-the-badge&logo=github&logoColor=FFE9B8&labelColor=0C1712" alt="GitHub" /></a>
+  <a href="mailto:chhabriadivyansh@gmail.com"><img src="https://img.shields.io/badge/Email-chhabriadivyansh%40gmail.com-D9822B?style=for-the-badge&logo=gmail&logoColor=FFE9B8&labelColor=0C1712" alt="Email" /></a>
 </p>
 
 <p align="center">
