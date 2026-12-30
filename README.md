@@ -1,8 +1,9 @@
 <a name="top"></a>
+<!-- Banner photo: Gilles Gonthier, CC BY 2.0. See CREDITS.md. -->
 
 <div align="center">
   <a href="https://github.com/divc13">
-    <img src="assets/divc13-banner.png" alt="A cute squirrel hugging an acorn in a dark forest — divc13" width="100%" />
+    <img src="assets/divc13-banner.png" alt="A real red squirrel holding a peanut on a warm white background — divc13" width="100%" />
   </a>
 </div>
 
