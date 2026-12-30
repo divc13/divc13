@@ -1,0 +1,50 @@
+name: Generate contribution snake
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
+      - "scripts/style_snake.py"
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate snake (dark / forest)
+        uses: miccy/snake-evolution@v1.3.0
+        with:
+          github_user_name: divc13
+          theme: sunset
+          outputs: assets/divc13-snake-forest.svg
+
+      - name: Generate snake (light / cream)
+        uses: miccy/snake-evolution@v1.3.0
+        with:
+          github_user_name: divc13
+          theme: sunset
+          outputs: assets/divc13-snake-cream.svg
+
+      - name: Recolour snake to the acorn-and-forest palette
+        run: |
+          python3 scripts/style_snake.py assets/divc13-snake-forest.svg assets/divc13-snake-forest.svg forest
+          python3 scripts/style_snake.py assets/divc13-snake-cream.svg assets/divc13-snake-cream.svg cream
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/divc13-snake-forest.svg assets/divc13-snake-cream.svg
+          git diff --staged --quiet || git commit -m "chore: refresh contribution snake"
+          git push
