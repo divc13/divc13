@@ -81,7 +81,7 @@ def style(src: Path, dst: Path, mode: str) -> None:
 
     # Point the solid sunset background at the gradient and layer a soft glow.
     bg = f'<rect width="745" height="101" fill="{PALETTES[mode]["#1a1a2e"]}" rx="6"/>'
-    bg_shape = "M0 0H745V95A6 6 0 0 1 739 101H6A6 6 0 0 1 0 95Z"
+    bg_shape = "M10 0H735A10 10 0 0 1 745 10V91A10 10 0 0 1 735 101H10A10 10 0 0 1 0 91V10A10 10 0 0 1 10 0Z"
     replacement = (
         f'<path d="{bg_shape}" fill="url(#snakeBg)"/>'
         f'<path d="{bg_shape}" fill="url(#snakeGlow)" pointer-events="none"/>'
