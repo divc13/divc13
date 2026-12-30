@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="630" viewBox="0 0 1000 630" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="620" viewBox="0 0 1000 620" role="img" aria-labelledby="title desc">
   <title id="title">divc13 — squirrel</title>
   <desc id="desc">A real Eurasian red squirrel with tufted ears sitting in snow holding a nut, blended into a warm cream background with a soft golden glow.</desc>
   <!-- Photo: "Sciurus vulgaris in snow - Helsinki, Finland (white BG).png" by Tomi Tapio K, Andreas Plank, CC BY-SA 2.0, via Wikimedia Commons. See CREDITS.md. -->
   <defs>
-    <clipPath id="cardClip"><rect width="1000" height="620" rx="14"/></clipPath>
+    <clipPath id="cardClip"><path d="M14 0H986A14 14 0 0 1 1000 14V620H0V14A14 14 0 0 1 14 0Z"/></clipPath>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="620" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#FDFBF6"/>
       <stop offset="0.55" stop-color="#FBF6EC"/>
