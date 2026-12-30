@@ -8,15 +8,11 @@
 </div>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/divyanshchhabria/"><img src="assets/link-linkedin.svg" alt="LinkedIn" height="38" /></a>&nbsp;&nbsp;
-  <a href="https://github.com/divc13"><img src="assets/link-github.svg" alt="GitHub" height="38" /></a>&nbsp;&nbsp;
-  <a href="mailto:chhabriadivyansh@gmail.com"><img src="assets/link-email.svg" alt="Email" height="38" /></a>
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/divc13-snake-forest.svg" />
     <source media="(prefers-color-scheme: light)" srcset="assets/divc13-snake-cream.svg" />
     <img src="assets/divc13-snake-forest.svg" alt="Contribution snake" width="100%" />
   </picture>
 </p>
+
+<p align="center"><a href="https://www.linkedin.com/in/divyanshchhabria/"><img src="assets/card-linkedin.svg" alt="LinkedIn — Divyansh Chhabria" width="33.33%" /></a><a href="https://github.com/divc13"><img src="assets/card-github.svg" alt="GitHub — divc13" width="33.33%" /></a><a href="mailto:chhabriadivyansh@gmail.com"><img src="assets/card-email.svg" alt="Email — chhabriadivyansh@gmail.com" width="33.33%" /></a></p>
